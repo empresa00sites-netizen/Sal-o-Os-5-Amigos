@@ -1,0 +1,165 @@
+.admin-main
+{
+  max-width:1100px;
+  margin:75px auto;
+  padding:0 7% 90px
+}
+
+.admin-heading
+{
+  display:flex;
+  align-items:end;
+  justify-content:space-between;
+  gap:30px
+}
+
+.admin-heading h1
+{
+  font:500 clamp(40px,5vw,60px)/1.1 var(--serif);
+  margin:18px 0
+}
+
+.admin-heading h1 em
+{
+  color:var(--gold);
+  font-weight:500
+}
+
+.admin-heading p:not(.eyebrow)
+{
+  font-size:12px;
+  color:var(--muted)
+}
+
+.admin-toolbar
+{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin:45px 0 15px;
+  padding:16px 0;
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line)
+}
+
+.admin-toolbar span
+{
+  font-size:11px;
+  color:var(--gold);
+  font-weight:700
+}
+
+.clear-button
+{
+  border:1px solid #6c5145;
+  background:transparent;
+  color:#d5a899;
+  padding:9px 12px;
+  font:10px var(--sans);
+  cursor:pointer
+}
+
+.admin-list
+{
+  display:grid;
+  gap:12px
+}
+
+.admin-card
+{
+  background:var(--card);
+  border:1px solid var(--line);
+  padding:22px;
+  display:grid;
+  grid-template-columns:1fr auto;
+  gap:20px;
+  align-items:center
+}
+
+.admin-card h2
+{
+  font:22px var(--serif);
+  font-weight:500;
+  margin:0 0 10px
+}
+
+.admin-card p
+{
+  font-size:11px;
+  color:var(--muted);
+  margin:5px 0
+}
+
+.admin-meta
+{
+  text-align:right
+}
+
+.admin-date
+{
+  color:var(--gold)!important;
+  font-size:12px!important
+}
+
+.demo-label
+{
+  display:inline-block;
+  margin-top:7px;
+  padding:5px 8px;
+  background:#333329;
+  color:#cbb88f;
+  font-size:8px;
+  letter-spacing:1px;
+  text-transform:uppercase
+}
+
+.empty-state
+{
+  padding:55px 20px;
+  text-align:center;
+  border:1px dashed #45463c;
+  color:var(--muted);
+  font-size:12px;
+  line-height:1.8
+}
+
+.empty-state strong
+{
+  display:block;
+  font:24px var(--serif);
+  color:var(--white);
+  margin-bottom:10px
+}
+
+.admin-warning
+{
+  margin-top:30px;
+  color:#8f9086;
+  font-size:10px;
+  line-height:1.7
+}
+
+@media(max-width:650px)
+{
+  .admin-main
+  {
+    margin:50px auto
+  }
+  .admin-heading
+  {
+    align-items:flex-start;
+    flex-direction:column
+  }
+  .admin-card
+  {
+    grid-template-columns:1fr
+  }
+  .admin-meta
+  {
+    text-align:left
+  }
+  .admin-toolbar
+  {
+    gap:15px
+  }
+}
